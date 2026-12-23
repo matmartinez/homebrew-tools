@@ -1,8 +1,8 @@
 class Blocksay < Formula
   desc "Render text as blocky ASCII art"
   homepage "https://github.com/matmartinez/blocksay"
-  url "https://github.com/matmartinez/blocksay/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "d5a54c0a1e37aa9848becb304eeddb59263079e7ea961448566b51430a733c95"
+  url "https://github.com/matmartinez/blocksay/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "14cc3dc190209d1ecd6975b3213bf3d1e33a96b0f6e5ad4a10a631b1f608a1b5"
   license "MIT"
 
   bottle do
