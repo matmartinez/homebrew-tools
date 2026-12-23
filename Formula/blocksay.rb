@@ -7,8 +7,8 @@ class Blocksay < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/matmartinez/tools"
-    rebuild 1
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "bffa71e5ca957d6d3b1783578df207ef2a7eb69bf4d30638758824e848619fe9"
+    manifest_sha256 "4cede2d8ab9eb31bde4fee631113e5a98f7e9571a68c4598e182de6d5fc449aa"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "7109c4cdf69c6fa3695b4d8bff5b1b7087066f9901d494882372c7deda74154a"
   end
 
   on_linux do
